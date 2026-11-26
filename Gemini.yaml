@@ -1,6 +1,6 @@
 payload:
 # >> Gemini
-
+  - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
