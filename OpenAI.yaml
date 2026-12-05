@@ -1,6 +1,8 @@
 payload:
 # >> OpenAI
   # 主域名
+  - DOMAIN-SUFFIX,searchgpt.com
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.site
