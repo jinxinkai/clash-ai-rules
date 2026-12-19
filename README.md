@@ -6,20 +6,40 @@ Clash 分流规则集合，覆盖主流 AI 服务与 AI 编程工具，帮助你
 
 | 规则文件 | 服务 | 规则数 | 说明 |
 |---|---|---|---|
-| `Anthropic.yaml` | Claude / Anthropic | 21 | Claude AI 核心域名、CDN、Auth0 认证、Sentry 监控等 |
+| `AI.yaml` | **海外 AI 汇总（推荐）** | 312 | 40 个海外 AI 产品一段汇总：OpenAI / Anthropic / Gemini / xAI / Cursor 五家取自本仓库对应文件，另含 Copilot、Perplexity、Poe、Meta AI、Midjourney、Runway、ElevenLabs、Suno、Hugging Face、Groq、Cohere、Manus、Dify、Devin 等；不含中国大陆 AI 服务 |
+| `Anthropic.yaml` | Claude / Anthropic | 44 | Claude AI 核心域名、CDN、Auth0 认证、Sentry 监控等 |
 | `AppleIntelligence.yaml` | Apple Intelligence | 2 | Apple Private Relay 中继服务 |
 | `AugmentCode.yaml` | AugmentCode | 1 | AugmentCode AI 编程助手 |
-| `Cursor.yaml` | Cursor | 5 | Cursor AI 编辑器、CDN、API 及 WorkOS 认证 |
-| `Gemini.yaml` | Google Gemini | 15 | Gemini / Bard / DeepMind / AI Studio / Colab |
-| `Meta.yaml` | Meta AI | ~392 | Meta 全家族（Facebook / Instagram / WhatsApp / Messenger / Oculus 等） |
-| `OpenAI.yaml` | OpenAI / ChatGPT | 47 | ChatGPT、Sora、Codex 及相关 CDN / 实时通信 / 客户端进程 / 自有 IP 段 |
+| `Cursor.yaml` | Cursor | 9 | Cursor AI 编辑器、CDN、API 及 WorkOS 认证 |
+| `Gemini.yaml` | Google Gemini | 61 | Gemini / Bard / DeepMind / AI Studio / Colab |
+| `Meta.yaml` | Meta AI | 571 | Meta 全家族（Facebook / Instagram / WhatsApp / Messenger / Oculus 等） |
+| `Muse.yaml` | Muse | 11 | Meta Muse 相关域名 |
+| `OpenAI.yaml` | OpenAI / ChatGPT | 49 | ChatGPT、Sora、Codex 及相关 CDN / 实时通信 / 客户端进程 / 自有 IP 段 |
 | `Trae.yaml` | Trae AI（字节跳动） | 11 | Trae AI 编辑器及后端基础设施 |
 | `Windsurf.yaml` | Windsurf / Codeium | 2 | Windsurf AI 编辑器 |
-| `xAI.yaml` | xAI / Grok / X | 32 | Grok AI 与 X (Twitter) 平台全量域名及 IP |
+| `xAI.yaml` | xAI / Grok | 4 | Grok 相关域名 |
 
 ## 使用方式
 
-在 Clash 配置文件中添加你需要的规则集。以下示例选择了 Cursor、Anthropic 和 Gemini：
+只想一份搞定海外 AI，直接引用汇总文件 `AI.yaml`：
+
+```yaml
+rule-providers:
+  ai:
+    type: http
+    path: ./AI.yaml
+    url: "https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/AI.yaml"
+    interval: 86400
+    proxy: Proxies
+    behavior: classical
+    format: yaml
+    size-limit: 0
+
+rules:
+  - RULE-SET,ai,US
+```
+
+也可以按服务单独引用。以下示例选择了 Cursor、Anthropic 和 Gemini：
 
 ```yaml
 rule-providers:
