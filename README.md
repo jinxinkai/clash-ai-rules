@@ -6,15 +6,15 @@ Clash 分流规则集合，覆盖主流 AI 服务与 AI 编程工具，帮助你
 
 | 规则文件 | 服务 | 规则数 | 说明 |
 |---|---|---|---|
-| `AI.yaml` | **海外 AI 汇总（推荐）** | 312 | 40 个海外 AI 产品一段汇总：OpenAI / Anthropic / Gemini / xAI / Cursor 五家取自本仓库对应文件，另含 Copilot、Perplexity、Poe、Meta AI、Midjourney、Runway、ElevenLabs、Suno、Hugging Face、Groq、Cohere、Manus、Dify、Devin 等；不含中国大陆 AI 服务 |
-| `Anthropic.yaml` | Claude / Anthropic | 44 | Claude AI 核心域名、CDN、Auth0 认证、Sentry 监控等 |
+| `AI.yaml` | **海外 AI 汇总（推荐）** | 337 | 43 个海外 AI 产品一段汇总：OpenAI / Anthropic / Gemini / xAI / Cursor 五家取自本仓库对应文件，另含 Copilot、Perplexity、Poe、Meta AI、Midjourney、Runway、ElevenLabs、Suno、Hugging Face、Groq、Cohere、Manus、Dify、Devin 等；不含中国大陆 AI 服务 |
+| `Anthropic.yaml` | Claude / Anthropic | 42 | Claude AI 核心域名、CDN、Auth0 认证等 |
 | `AppleIntelligence.yaml` | Apple Intelligence | 2 | Apple Private Relay 中继服务 |
 | `AugmentCode.yaml` | AugmentCode | 1 | AugmentCode AI 编程助手 |
 | `Cursor.yaml` | Cursor | 9 | Cursor AI 编辑器、CDN、API 及 WorkOS 认证 |
-| `Gemini.yaml` | Google Gemini | 61 | Gemini / Bard / DeepMind / AI Studio / Colab |
+| `Gemini.yaml` | Google Gemini | 65 | Gemini / Bard / DeepMind / AI Studio / Colab |
 | `Meta.yaml` | Meta AI | 571 | Meta 全家族（Facebook / Instagram / WhatsApp / Messenger / Oculus 等） |
 | `Muse.yaml` | Muse | 11 | Meta Muse 相关域名 |
-| `OpenAI.yaml` | OpenAI / ChatGPT | 49 | ChatGPT、Sora、Codex 及相关 CDN / 实时通信 / 客户端进程 / 自有 IP 段 |
+| `OpenAI.yaml` | OpenAI / ChatGPT | 59 | ChatGPT、Sora、Codex 及相关 CDN / 实时通信 / 客户端进程 / 自有 IP 段 |
 | `Trae.yaml` | Trae AI（字节跳动） | 11 | Trae AI 编辑器及后端基础设施 |
 | `Windsurf.yaml` | Windsurf / Codeium | 2 | Windsurf AI 编辑器 |
 | `xAI.yaml` | xAI / Grok | 4 | Grok 相关域名 |
