@@ -33,7 +33,11 @@ payload:
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   # 跟踪 / 遥测
   - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
+  - DOMAIN,o33249.ingest.us.sentry.io
+  - DOMAIN,rum.browser-intake-datadoghq.com
   - DOMAIN,openai.qualtrics.com
   # Advanced Voice (LiveKit)
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
@@ -41,11 +45,18 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   # 人机验证 (Arkose)
   - DOMAIN,openai-api.arkoselabs.com
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN,client-api.arkoselabs.com
   # 功能开关 / 灰度 (Statsig)
-  - DOMAIN-SUFFIX,api.statsig.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
-  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN,api.statsig.com
+  # 认证 (WorkOS) / 验证 / 支付
+  - DOMAIN,cdn.workos.com
+  - DOMAIN,forwarder.workos.com
+  - DOMAIN,frontend-apps-multi-region.workos.com
+  - DOMAIN,images.workoscdn.com
+  - DOMAIN,setup.workos.com
+  - DOMAIN,workos.imgix.net
+  - DOMAIN,challenges.cloudflare.com
+  - DOMAIN,js.stripe.com
   # 客服 / 帮助中心 (Intercom)
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
