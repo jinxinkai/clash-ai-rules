@@ -37,7 +37,11 @@ payload:
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   # 跟踪 / 遥测
   - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
+  - DOMAIN,o33249.ingest.us.sentry.io
+  - DOMAIN,rum.browser-intake-datadoghq.com
   - DOMAIN,openai.qualtrics.com
   # Advanced Voice (LiveKit)
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
@@ -45,14 +49,18 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   # 人机验证 (Arkose)
   - DOMAIN,openai-api.arkoselabs.com
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN,client-api.arkoselabs.com
   # 功能开关 / 灰度 (Statsig)
-  - DOMAIN-SUFFIX,api.statsig.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
-  - DOMAIN-SUFFIX,featuregates.org
-  # 客服 / 帮助中心 (Intercom)
-  - DOMAIN-SUFFIX,intercom.io
-  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN,api.statsig.com
+  # 认证 (WorkOS) / 验证 / 支付
+  - DOMAIN,cdn.workos.com
+  - DOMAIN,forwarder.workos.com
+  - DOMAIN,frontend-apps-multi-region.workos.com
+  - DOMAIN,images.workoscdn.com
+  - DOMAIN,setup.workos.com
+  - DOMAIN,workos.imgix.net
+  - DOMAIN,challenges.cloudflare.com
+  - DOMAIN,js.stripe.com
   # 关键字 / IP 兜底
   - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,chatgpt
@@ -102,10 +110,8 @@ payload:
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic-com.ghost.io
   # 监控和遥测
-  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN,cdn.growthbook.io
-  - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN-KEYWORD,datadog
   - DOMAIN-KEYWORD,sift
   # 客服 / 第三方 widget
@@ -156,27 +162,31 @@ payload:
   - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
-  - DOMAIN-SUFFIX,aicode.googleapis.com
-  - DOMAIN-SUFFIX,aida.googleapis.com
-  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,aisandbox-pa.googleapis.com
+  - DOMAIN,geller-pa.googleapis.com
+  - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,g.ai
-  - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,jules.google
   - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
-  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,notebook.google
   - DOMAIN-SUFFIX,notebook.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
-  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
 
 # >> xAI
@@ -212,25 +222,30 @@ payload:
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,copilot-reports.github.com
+  - DOMAIN,origin-tracker.githubusercontent.com
+  - DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host.webpubsub.azure.com
 
 # >> Microsoft Copilot
-  - DOMAIN-SUFFIX,api.microsoftapp.net
-  - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,copilot-stg.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
   - DOMAIN-SUFFIX,copilot.com
   - DOMAIN-SUFFIX,copilot.microsoft.com
-  - DOMAIN-SUFFIX,edgeservices.bing.com
   - DOMAIN,api.msn.com
+  - DOMAIN,bing-shopping.microsoft-falcon.io
+  - DOMAIN,default.exp-tas.com
+  - DOMAIN,edgeservices.bing.com
   - DOMAIN,assets.msn.com
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
-  - DOMAIN,in.appcenter.ms
   - DOMAIN,location.microsoft.com
   - DOMAIN,odc.officeapps.live.com
   - DOMAIN,r.bing.com
-  - DOMAIN,self.events.data.microsoft.com
   - DOMAIN,services.bingapis.com
   - DOMAIN,static.cloudflareinsights.com
   - DOMAIN,sydney.bing.com
@@ -268,6 +283,8 @@ payload:
 # >> Runway
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,runwayml.com
+  - DOMAIN,dnznrvs05pmza.cloudfront.net
+  - DOMAIN,runway-static-assets.s3.amazonaws.com
 
 # >> Ideogram
   - DOMAIN-SUFFIX,ideogram.ai
@@ -279,6 +296,7 @@ payload:
   - DOMAIN-SUFFIX,elevenlabs.com
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
+  - DOMAIN-SUFFIX,elevenmusic.io
 
 # >> Suno
   - DOMAIN-SUFFIX,suno.ai
@@ -292,6 +310,7 @@ payload:
 # >> Replicate
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
 
 # >> OpenRouter
   - DOMAIN-SUFFIX,openrouter.ai
@@ -368,6 +387,18 @@ payload:
 # >> LivePerson
   - DOMAIN-SUFFIX,liveperson.net
   - DOMAIN-SUFFIX,lpsnmedia.net
+
+# >> Bolt
+  - DOMAIN-SUFFIX,bolt.new
+
+# >> Lovable
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
+
+# >> v0
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
 
 # >> 其他 AI 服务
   - DOMAIN-SUFFIX,agentclientprotocol.com
