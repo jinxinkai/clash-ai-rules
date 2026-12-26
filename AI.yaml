@@ -1,7 +1,9 @@
-# AI 汇总规则（2026-12-19 生成）
+# AI 汇总规则（2026-12-19 生成，2026-12-26 扩充知名产品）
 # 现有五家（OpenAI/Anthropic/Gemini/xAI/Cursor）取自本仓库对应文件，其余产品取自上游：
 # VPSDance/ai-proxy-rules、v2fly/domain-list-community（category-ai-!cn 及各产品 data 文件）、
-# blackmatrix7/ios_rule_script（Copilot）。已按功能覆盖去重；大陆 AI 服务按要求未收录。
+# blackmatrix7/ios_rule_script（Copilot）；2026-12-26 增补取自 VPSDance global.yaml、
+# viewer12/OverseasAI.list、MetaCubeX category-ai-!cn 存量中的知名海外产品。
+# 已按功能覆盖去重；大陆 AI 服务按要求未收录。
 payload:
 # >> OpenAI
   # 主域名
@@ -188,12 +190,20 @@ payload:
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
+  - DOMAIN-SUFFIX,flowmusic.app
+  - DOMAIN-SUFFIX,producer.ai
+  - DOMAIN-SUFFIX,riffusion.com
 
 # >> xAI
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grok.x.com
   - DOMAIN-SUFFIX,grokipedia.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok-sandbox.com
+  - DOMAIN-SUFFIX,groksupport.com
+  - DOMAIN-SUFFIX,groktpcontent.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
 
 # >> Cursor
   - DOMAIN-SUFFIX,cursor.sh
@@ -214,6 +224,7 @@ payload:
   - PROCESS-NAME,Windsurf
   - PROCESS-NAME,Windsurf.exe
   - PROCESS-NAME,windsurf
+  - DOMAIN-SUFFIX,windsurf.ai
 
 # >> GitHub Copilot
   - DOMAIN-SUFFIX,githubcopilot.com
@@ -328,6 +339,7 @@ payload:
 # >> Manus
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
+  - DOMAIN-SUFFIX,manus.ai
 
 # >> Dify
   - DOMAIN-SUFFIX,dify.ai
@@ -339,15 +351,18 @@ payload:
 
 # >> Tabnine
   - DOMAIN-SUFFIX,tabnine.com
+  - DOMAIN-SUFFIX,tabbyml.com
 
 # >> Sourcegraph
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,ampworkers.com
   - DOMAIN-SUFFIX,cody.dev
   - DOMAIN-SUFFIX,sourcegraph.com
+  - DOMAIN-SUFFIX,ampcode.ai
 
 # >> Devin
   - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,cognition.ai
 
 # >> Cline
   - DOMAIN-SUFFIX,cline.bot
@@ -367,6 +382,7 @@ payload:
 
 # >> Ollama
   - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN-SUFFIX,ollama.ai
 
 # >> ComfyUI
   - DOMAIN-SUFFIX,comfy.org
@@ -399,6 +415,352 @@ payload:
 # >> v0
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
+
+# >> Adobe Firefly
+  - DOMAIN-SUFFIX,firefly.adobe.com
+  - DOMAIN-SUFFIX,firefly.adobe.io
+
+# >> Replit
+  - DOMAIN-SUFFIX,repl.co
+  - DOMAIN-SUFFIX,repl.it
+  - DOMAIN-SUFFIX,replit.app
+  - DOMAIN-SUFFIX,replit.com
+  - DOMAIN-SUFFIX,replit.dev
+
+# >> fal.ai
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
+
+# >> HeyGen
+  - DOMAIN-SUFFIX,heygen.ai
+  - DOMAIN-SUFFIX,heygen.com
+
+# >> Higgsfield
+  - DOMAIN-SUFFIX,higgsfield.ai
+  - DOMAIN,images.higgs.ai
+
+# >> Inflection / Pi
+  - DOMAIN-SUFFIX,inflection.ai
+  - DOMAIN-SUFFIX,pi.ai
+
+# >> Kilo Code
+  - DOMAIN-SUFFIX,kilo.ai
+  - DOMAIN-SUFFIX,kilo.codes
+  - DOMAIN-SUFFIX,kilocode.ai
+
+# >> LTX Studio
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio
+
+# >> Luma AI
+  - DOMAIN-SUFFIX,cdn-luma.com
+  - DOMAIN-SUFFIX,luma.ai
+  - DOMAIN-SUFFIX,lumalabs.ai
+
+# >> NVIDIA NIM
+  - DOMAIN,build.nvidia.com
+  - DOMAIN,integrate.api.nvidia.com
+
+# >> Speechify
+  - DOMAIN-SUFFIX,speechify.ai
+  - DOMAIN-SUFFIX,speechify.com
+  - DOMAIN,us-central1-speechifymobile.cloudfunctions.net
+
+# >> Stability AI
+  - DOMAIN-SUFFIX,dreamstudio.ai
+  - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,stableaudio.com
+
+# >> Together AI
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,together.xyz
+
+# >> Augment Code
+  - DOMAIN-SUFFIX,augment.dev
+  - DOMAIN-SUFFIX,augmentcode.com
+
+# >> Black Forest Labs
+  - DOMAIN-SUFFIX,bfl.ai
+  - DOMAIN-SUFFIX,blackforestlabs.ai
+
+# >> Cartesia
+  - DOMAIN-SUFFIX,cartesia.ai
+
+# >> Character.AI
+  - DOMAIN-SUFFIX,character.ai
+  - DOMAIN-SUFFIX,characterai.io
+
+# >> Civitai
+  - DOMAIN-SUFFIX,civitai.com
+
+# >> Continue
+  - DOMAIN-SUFFIX,continue.dev
+
+# >> Deepgram
+  - DOMAIN-SUFFIX,deepgram.com
+
+# >> Descript
+  - DOMAIN-SUFFIX,descript.com
+
+# >> Factory
+  - DOMAIN-SUFFIX,factory.ai
+
+# >> Fireworks AI
+  - DOMAIN-SUFFIX,fireworks.ai
+
+# >> Genspark
+  - DOMAIN-SUFFIX,genspark.ai
+
+# >> InVideo
+  - DOMAIN-SUFFIX,invideo.io
+
+# >> Krea
+  - DOMAIN-SUFFIX,krea.ai
+
+# >> LMArena
+  - DOMAIN-SUFFIX,lmarena.ai
+
+# >> Leonardo AI
+  - DOMAIN-SUFFIX,leonardo.ai
+
+# >> Murf AI
+  - DOMAIN-SUFFIX,murf.ai
+
+# >> Otter.ai
+  - DOMAIN-SUFFIX,otter.ai
+
+# >> Recraft
+  - DOMAIN-SUFFIX,recraft.ai
+
+# >> Synthesia
+  - DOMAIN-SUFFIX,synthesia.io
+
+# >> Udio
+  - DOMAIN-SUFFIX,udio.com
+
+# >> Viggle
+  - DOMAIN-SUFFIX,viggle.ai
+
+# >> Voyage AI
+  - DOMAIN-SUFFIX,voyageai.com
+
+# >> You.com
+  - DOMAIN-SUFFIX,you.com
+
+# >> Zed
+  - DOMAIN-SUFFIX,zed.dev
+
+# >> Abacus.AI
+  - DOMAIN-SUFFIX,abacus.ai
+
+# >> AI21 Labs
+  - DOMAIN-SUFFIX,ai21.com
+  - DOMAIN-SUFFIX,ai21labs.com
+
+# >> Aleph Alpha
+  - DOMAIN-SUFFIX,aleph-alpha.com
+
+# >> Allen AI
+  - DOMAIN-SUFFIX,allenai.org
+
+# >> Artbreeder
+  - DOMAIN-SUFFIX,artbreeder.com
+
+# >> AssemblyAI
+  - DOMAIN-SUFFIX,assemblyai.com
+
+# >> Bardeen
+  - DOMAIN-SUFFIX,bardeen.ai
+
+# >> Base44
+  - DOMAIN-SUFFIX,base44.app
+  - DOMAIN-SUFFIX,base44.com
+
+# >> Beautiful.ai
+  - DOMAIN-SUFFIX,beautiful.ai
+
+# >> Captions
+  - DOMAIN-SUFFIX,captions.ai
+
+# >> Colossyan
+  - DOMAIN-SUFFIX,colossyan.com
+
+# >> Copy.ai
+  - DOMAIN-SUFFIX,copy.ai
+
+# >> D-ID
+  - DOMAIN-SUFFIX,d-id.com
+
+# >> Dust
+  - DOMAIN-SUFFIX,dust.tt
+
+# >> Eigent
+  - DOMAIN-SUFFIX,eigent.ai
+
+# >> Exa
+  - DOMAIN-SUFFIX,exa.ai
+
+# >> Fathom
+  - DOMAIN-SUFFIX,fathom.video
+
+# >> Firecrawl
+  - DOMAIN-SUFFIX,firecrawl.dev
+
+# >> Fireflies.ai
+  - DOMAIN-SUFFIX,fireflies.ai
+
+# >> Fliki
+  - DOMAIN-SUFFIX,fliki.ai
+
+# >> Genmo
+  - DOMAIN-SUFFIX,genmo.ai
+
+# >> Glean
+  - DOMAIN-SUFFIX,glean.com
+
+# >> Granola
+  - DOMAIN-SUFFIX,granola.ai
+  - DOMAIN-SUFFIX,granola.so
+
+# >> Greptile
+  - DOMAIN-SUFFIX,greptile.com
+
+# >> Hebbia
+  - DOMAIN-SUFFIX,hebbia.ai
+  - DOMAIN-SUFFIX,hebbia.com
+
+# >> Hedra
+  - DOMAIN-SUFFIX,hedra.com
+
+# >> Hume AI
+  - DOMAIN-SUFFIX,hume.ai
+
+# >> Kaiber
+  - DOMAIN-SUFFIX,kaiber.ai
+
+# >> Langfuse
+  - DOMAIN-SUFFIX,langfuse.com
+
+# >> LangSmith
+  - DOMAIN-SUFFIX,langsmith.com
+
+# >> Lindy
+  - DOMAIN-SUFFIX,lindy.ai
+
+# >> Liquid AI
+  - DOMAIN-SUFFIX,liquid.ai
+
+# >> LlamaIndex
+  - DOMAIN-SUFFIX,llamaindex.ai
+
+# >> LMNT
+  - DOMAIN-SUFFIX,lmnt.com
+
+# >> MeetGeek
+  - DOMAIN-SUFFIX,meetgeek.ai
+
+# >> Mem
+  - DOMAIN-SUFFIX,mem.ai
+
+# >> MindStudio
+  - DOMAIN-SUFFIX,mindstudio.ai
+
+# >> Modal
+  - DOMAIN-SUFFIX,modal.com
+
+# >> Nomic AI
+  - DOMAIN-SUFFIX,nomic.ai
+
+# >> PhotoRoom
+  - DOMAIN-SUFFIX,photoroom.com
+
+# >> Pictory
+  - DOMAIN-SUFFIX,pictory.ai
+
+# >> Pieces
+  - DOMAIN-SUFFIX,pieces.app
+
+# >> PlayHT
+  - DOMAIN-SUFFIX,play.ht
+
+# >> Qodo
+  - DOMAIN-SUFFIX,qodo.ai
+
+# >> QuillBot
+  - DOMAIN-SUFFIX,quillbot.com
+
+# >> Rask AI
+  - DOMAIN-SUFFIX,rask.ai
+
+# >> Read AI
+  - DOMAIN-SUFFIX,read.ai
+
+# >> Refact
+  - DOMAIN-SUFFIX,refact.ai
+
+# >> Reka AI
+  - DOMAIN-SUFFIX,reka.ai
+
+# >> remove.bg
+  - DOMAIN-SUFFIX,remove.bg
+
+# >> Roo Code
+  - DOMAIN-SUFFIX,roocode.com
+
+# >> Rytr
+  - DOMAIN-SUFFIX,rytr.me
+
+# >> SambaNova
+  - DOMAIN-SUFFIX,sambanova.ai
+
+# >> Sierra
+  - DOMAIN-SUFFIX,sierra.ai
+
+# >> SOUNDRAW
+  - DOMAIN-SUFFIX,soundraw.io
+
+# >> Sudowrite
+  - DOMAIN-SUFFIX,sudowrite.com
+
+# >> Supermaven
+  - DOMAIN-SUFFIX,supermaven.com
+
+# >> Tavily
+  - DOMAIN-SUFFIX,tavily.com
+
+# >> Thinking Machines Lab
+  - DOMAIN-SUFFIX,thinkingmachines.ai
+
+# >> tl;dv
+  - DOMAIN-SUFFIX,tldv.io
+
+# >> Topaz Labs
+  - DOMAIN-SUFFIX,topazlabs.com
+
+# >> Typecast
+  - DOMAIN-SUFFIX,typecast.ai
+
+# >> Warp
+  - DOMAIN-SUFFIX,warp.dev
+
+# >> Weights & Biases
+  - DOMAIN-SUFFIX,wandb.ai
+  - DOMAIN-SUFFIX,wandb.com
+
+# >> WellSaid Labs
+  - DOMAIN-SUFFIX,wellsaid.io
+  - DOMAIN-SUFFIX,wellsaidlabs.com
+
+# >> Wordtune
+  - DOMAIN-SUFFIX,wordtune.com
+
+# >> Writer
+  - DOMAIN-SUFFIX,writer.com
+
+# >> Writesonic
+  - DOMAIN-SUFFIX,writesonic.com
 
 # >> 其他 AI 服务
   - DOMAIN-SUFFIX,agentclientprotocol.com
@@ -443,3 +805,10 @@ payload:
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
+  - DOMAIN-SUFFIX,ai.cloudflare.com
+  - DOMAIN-SUFFIX,clawhub.com
+  - DOMAIN-SUFFIX,magnific.ai
+  - DOMAIN-SUFFIX,opencode.com
+  - DOMAIN-SUFFIX,opencode.dev
+  - DOMAIN-SUFFIX,opncd.ai
+  - DOMAIN,ai-gateway.vercel.sh
