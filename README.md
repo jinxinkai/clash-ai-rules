@@ -6,7 +6,7 @@ Clash 分流规则集合，覆盖主流 AI 服务与 AI 编程工具，帮助你
 
 | 规则文件 | 服务 | 规则数 | 说明 |
 |---|---|---|---|
-| `AI.yaml` | **海外 AI 汇总（推荐）** | 337 | 43 个海外 AI 产品一段汇总：OpenAI / Anthropic / Gemini / xAI / Cursor 五家取自本仓库对应文件，另含 Copilot、Perplexity、Poe、Meta AI、Midjourney、Runway、ElevenLabs、Suno、Hugging Face、Groq、Cohere、Manus、Dify、Devin 等；不含中国大陆 AI 服务 |
+| `AI.yaml` | **海外 AI 汇总（推荐）** | 494 | 148 个海外 AI 产品一段汇总：OpenAI / Anthropic / Gemini / xAI / Cursor 五家取自本仓库对应文件，另含 Copilot、Perplexity、Poe、Meta AI、Midjourney、Runway、ElevenLabs、Suno、Hugging Face、Groq、Cohere、Manus、Dify、Devin 等；不含中国大陆 AI 服务 |
 | `Anthropic.yaml` | Claude / Anthropic | 42 | Claude AI 核心域名、CDN、Auth0 认证等 |
 | `AppleIntelligence.yaml` | Apple Intelligence | 2 | Apple Private Relay 中继服务 |
 | `AugmentCode.yaml` | AugmentCode | 1 | AugmentCode AI 编程助手 |
