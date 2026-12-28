@@ -571,3 +571,15 @@ payload:
   - IP-CIDR,54.235.23.242/32
   - IP-CIDR,54.93.124.31/32
   - IP-ASN,32934
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,fb.gg
+  - DOMAIN-SUFFIX,fb.watch
+  - DOMAIN-SUFFIX,fbwat.ch
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,tfbnw.net
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,vibes.ai
