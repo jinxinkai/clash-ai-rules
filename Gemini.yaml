@@ -67,3 +67,6 @@ payload:
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
+  - DOMAIN-SUFFIX,flowmusic.app
+  - DOMAIN-SUFFIX,producer.ai
+  - DOMAIN-SUFFIX,riffusion.com
