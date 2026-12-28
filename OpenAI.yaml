@@ -58,8 +58,6 @@ payload:
   - DOMAIN,challenges.cloudflare.com
   - DOMAIN,js.stripe.com
   # 客服 / 帮助中心 (Intercom)
-  - DOMAIN-SUFFIX,intercom.io
-  - DOMAIN-SUFFIX,intercomcdn.com
   # 关键字 / IP 兜底
   - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,chatgpt
