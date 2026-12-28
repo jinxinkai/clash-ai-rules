@@ -1,3 +1,4 @@
 payload:
 # >> AugmentCode
   - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,augment.dev
