@@ -204,6 +204,7 @@ payload:
   - DOMAIN-SUFFIX,groktpcontent.com
   - DOMAIN-SUFFIX,grokusercontent.com
   - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,grokbot.com
 
 # >> Cursor
   - DOMAIN-SUFFIX,cursor.sh
@@ -781,7 +782,6 @@ payload:
   - DOMAIN-SUFFIX,dreamgen.com
   - DOMAIN-SUFFIX,duck.ai
   - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
-  - DOMAIN-SUFFIX,grokbot.com
   - DOMAIN-SUFFIX,h2o.ai
   - DOMAIN-SUFFIX,kiro.dev
   - DOMAIN-SUFFIX,langchain.com
