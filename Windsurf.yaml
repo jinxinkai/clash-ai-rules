@@ -2,3 +2,6 @@ payload:
 # >> Windsurf
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.build
+  - DOMAIN-SUFFIX,windsurf.ai
