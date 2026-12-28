@@ -4,3 +4,9 @@ payload:
   - DOMAIN-SUFFIX,grok.x.com
   - DOMAIN-SUFFIX,grokipedia.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok-sandbox.com
+  - DOMAIN-SUFFIX,groksupport.com
+  - DOMAIN-SUFFIX,groktpcontent.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,grokbot.com
