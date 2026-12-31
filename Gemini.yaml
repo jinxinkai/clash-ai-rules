@@ -51,6 +51,10 @@ payload:
   - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,jetski-webchannel.googleapis.com
+  - DOMAIN,lh3.googleusercontent.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,flow.google
@@ -70,3 +74,5 @@ payload:
   - DOMAIN-SUFFIX,flowmusic.app
   - DOMAIN-SUFFIX,producer.ai
   - DOMAIN-SUFFIX,riffusion.com
+  - DOMAIN-SUFFIX,stitch.google.com
+  - DOMAIN-SUFFIX,google.ai
