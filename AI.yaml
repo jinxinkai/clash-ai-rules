@@ -174,6 +174,10 @@ payload:
   - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,jetski-webchannel.googleapis.com
+  - DOMAIN,lh3.googleusercontent.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,flow.google
@@ -193,6 +197,8 @@ payload:
   - DOMAIN-SUFFIX,flowmusic.app
   - DOMAIN-SUFFIX,producer.ai
   - DOMAIN-SUFFIX,riffusion.com
+  - DOMAIN-SUFFIX,stitch.google.com
+  - DOMAIN-SUFFIX,google.ai
 
 # >> xAI
   - DOMAIN-SUFFIX,grok.com
@@ -529,6 +535,9 @@ payload:
 # >> Murf AI
   - DOMAIN-SUFFIX,murf.ai
 
+# >> Opus
+  - DOMAIN-SUFFIX,opus.pro
+
 # >> Otter.ai
   - DOMAIN-SUFFIX,otter.ai
 
@@ -560,11 +569,21 @@ payload:
   - DOMAIN-SUFFIX,ai21.com
   - DOMAIN-SUFFIX,ai21labs.com
 
+# >> Akool
+  - DOMAIN-SUFFIX,akool.com
+
 # >> Aleph Alpha
   - DOMAIN-SUFFIX,aleph-alpha.com
 
 # >> Allen AI
   - DOMAIN-SUFFIX,allenai.org
+
+# >> Arcads
+  - DOMAIN-SUFFIX,arcads.ai
+
+# >> Arpeggi
+  - DOMAIN-SUFFIX,arpeggi.io
+  - DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com
 
 # >> Artbreeder
   - DOMAIN-SUFFIX,artbreeder.com
@@ -582,8 +601,12 @@ payload:
 # >> Beautiful.ai
   - DOMAIN-SUFFIX,beautiful.ai
 
+# >> Boomy
+  - DOMAIN-SUFFIX,boomy.com
+
 # >> Captions
   - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,captions-cdn.xyz
 
 # >> Colossyan
   - DOMAIN-SUFFIX,colossyan.com
@@ -591,8 +614,15 @@ payload:
 # >> Copy.ai
   - DOMAIN-SUFFIX,copy.ai
 
+# >> Creatify
+  - DOMAIN-SUFFIX,creatify.ai
+
 # >> D-ID
   - DOMAIN-SUFFIX,d-id.com
+  - DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com
+  - DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com
 
 # >> Dust
   - DOMAIN-SUFFIX,dust.tt
@@ -614,6 +644,10 @@ payload:
 
 # >> Fliki
   - DOMAIN-SUFFIX,fliki.ai
+
+# >> Flora
+  - DOMAIN-SUFFIX,flora.ai
+  - DOMAIN-SUFFIX,florafauna.ai
 
 # >> Genmo
   - DOMAIN-SUFFIX,genmo.ai
@@ -640,6 +674,10 @@ payload:
 
 # >> Kaiber
   - DOMAIN-SUFFIX,kaiber.ai
+
+# >> Kits AI
+  - DOMAIN-SUFFIX,kits.ai
+  - DOMAIN-SUFFIX,kitsstorage.com
 
 # >> Langfuse
   - DOMAIN-SUFFIX,langfuse.com
@@ -668,8 +706,14 @@ payload:
 # >> MindStudio
   - DOMAIN-SUFFIX,mindstudio.ai
 
+# >> Mirage
+  - DOMAIN-SUFFIX,mirage.app
+
 # >> Modal
   - DOMAIN-SUFFIX,modal.com
+
+# >> Mubert
+  - DOMAIN-SUFFIX,mubert.com
 
 # >> Nomic AI
   - DOMAIN-SUFFIX,nomic.ai
@@ -722,6 +766,10 @@ payload:
 # >> SOUNDRAW
   - DOMAIN-SUFFIX,soundraw.io
 
+# >> Submagic
+  - DOMAIN-SUFFIX,submagic.co
+  - DOMAIN-SUFFIX,submagic.pro
+
 # >> Sudowrite
   - DOMAIN-SUFFIX,sudowrite.com
 
@@ -745,6 +793,10 @@ payload:
 
 # >> Warp
   - DOMAIN-SUFFIX,warp.dev
+
+# >> Weavy
+  - DOMAIN-SUFFIX,weavy.ai
+  - DOMAIN,weave.figma.com
 
 # >> Weights & Biases
   - DOMAIN-SUFFIX,wandb.ai
